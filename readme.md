@@ -113,15 +113,21 @@ Select your option:
 Below are sample screenshots from the system.
 _(Replace with your actual file names; ensure they are located in the `/screenshots` directory)_
 
-|          Login Screen           |            Dashboard Screen             |
-| :-----------------------------: | :-------------------------------------: |
-| ![Login](screenshots/login.png) | ![Dashboard](screenshots/dashboard.png) |
+### Add Donor
 
-|                  Donation Form                  |
-| :---------------------------------------------: |
-| ![Donation Form](screenshots/donation_form.png) |
+![Add Donor](screenshots/add.donor.png)
 
----
+### Donations List
+
+![Donations](screenshots/donations.png)
+
+### Search Donor
+
+![Search Donor](screenshots/searchdonor.png)
+
+### View Donor
+
+## ![View Donor](screenshots/viewdonor.png)
 
 ## Contributing
 
